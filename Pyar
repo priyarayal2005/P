@@ -1,0 +1,1 @@
+<!DOCTYPE html><html><head><title>Hey</title></head><body style="display:flex;justify-content:center;align-items:center;height:100vh;font-size:40px;font-family:sans-serif;"><h1 id="t">I HATE YOU 💔</h1><script>setTimeout(()=>{t.innerHTML="I LOVE YOU ❤️";t.style.color="red"},2000)</script></body></html>
